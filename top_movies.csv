@@ -1,51 +1,51 @@
 title,rating,popularity,category,release_date
-the eternal sunshine tour,9.1,18.0647,now_playing,2026-12-12
-Batman: Knightfall Part 1: Knightfall,9.0,28.9674,top_rated,2026-08-25
-Avatar Aang: The Last Airbender,8.9,33.5595,top_rated,2026-07-24
-Avatar Aang: The Last Airbender,8.9,33.5595,popular,2026-07-24
-Hershey,8.9,4.0532,upcoming,2026-11-25
-Swapped,8.81,23.9917,top_rated,2026-05-01
-Accidental Partners,8.789,9.7903,top_rated,2026-03-12
-Demon Slayer: Kimetsu no Yaiba Infinity Castle,8.785,30.3665,top_rated,2025-07-18
-The Shawshank Redemption,8.736,61.2281,top_rated,1994-09-23
-The Shawshank Redemption,8.736,60.3779,popular,1994-09-23
-Facing El Chapo,8.725,14.2401,top_rated,2026-08-21
-The Godfather,8.691,57.3753,top_rated,1972-03-14
-The Godfather,8.691,56.77,popular,1972-03-14
-Project Hail Mary,8.602,71.2051,top_rated,2026-03-15
-Project Hail Mary,8.602,71.7684,popular,2026-03-15
-Project Hail Mary,8.602,71.2051,now_playing,2026-03-15
-Chainsaw Man - The Movie: Reze Arc,8.6,27.8966,top_rated,2025-09-19
-Ray Gunn,8.6,25.2881,now_playing,2026-12-02
-12 Angry Men,8.581,27.5438,top_rated,1957-04-10
-The Godfather Part II,8.574,29.127,top_rated,1974-12-20
-Ghost Soldier,8.573,70.9385,popular,2026-11-04
-Ghost Soldier,8.573,70.9385,upcoming,2026-11-04
-Schindler's List,8.571,28.4587,top_rated,1993-12-15
-The Dark Knight,8.542,59.6574,top_rated,2008-07-16
-Spirited Away,8.537,51.2463,top_rated,2001-07-20
-Spirited Away,8.537,49.7008,popular,2001-07-20
-Spirited Away,8.537,51.2463,now_playing,2001-07-20
-Spirited Away,8.537,49.7008,upcoming,2001-07-20
-Young Hearts,8.536,13.9748,top_rated,2024-10-26
-Michael,8.535,30.4371,top_rated,2026-04-22
-My Dearest Assassin,8.527,10.3487,top_rated,2026-05-06
-The Lord of the Rings: The Return of the King,8.51,42.863,top_rated,2003-12-17
-The Lord of the Rings: The Return of the King,8.51,41.8489,popular,2003-12-17
-The Green Mile,8.504,31.833,top_rated,1999-12-10
-Dilwale Dulhania Le Jayenge,8.5,8.6171,top_rated,1995-10-20
-GoodFellas,8.5,27.1181,top_rated,1990-09-12
-The Dark Knight,8.5,59.8449,popular,2008-07-16
-Ghost Soldier,8.5,66.395,now_playing,2026-11-04
-Interstellar,8.495,70.9416,top_rated,2014-11-04
-Interstellar,8.495,71.5628,popular,2014-11-04
-Your Name.,8.491,34.5649,top_rated,2016-07-01
-Your Name.,8.491,34.5649,popular,2016-07-01
-Your Name.,8.491,34.5649,now_playing,2016-07-01
-Parasite,8.489,46.3895,top_rated,2019-05-30
-Parasite,8.489,46.261,popular,2019-05-30
-Pulp Fiction,8.48,37.35,top_rated,1994-09-10
-Pulp Fiction,8.48,36.592,popular,1994-09-10
-Harakiri,8.476,11.082,top_rated,1962-09-16
-"The Good, the Bad and the Ugly",8.469,23.6453,top_rated,1966-12-23
-Impossible Things,8.468,4.0538,top_rated,2021-06-17
+Batman: Knightfall Part 1: Knightfall,8.982,30.0972,top_rated,2026-06-23
+Avatar Aang: The Last Airbender,8.903,32.6597,top_rated,2026-07-24
+Hershey,8.9,3.9784,upcoming,2026-11-25
+Swapped,8.808,24.0753,top_rated,2026-05-01
+Accidental Partners,8.789,10.2119,top_rated,2026-03-12
+Demon Slayer: Kimetsu no Yaiba Infinity Castle,8.782,28.2066,top_rated,2025-07-18
+The Shawshank Redemption,8.736,59.5228,top_rated,1994-09-23
+The Shawshank Redemption,8.736,59.5228,popular,1994-09-23
+Facing El Chapo,8.725,16.022,top_rated,2026-08-21
+Scorpion,8.692,17.3049,now_playing,2026-11-26
+The Godfather,8.691,58.4387,top_rated,1972-03-14
+The Godfather,8.691,58.4387,popular,1972-03-14
+Project Hail Mary,8.601,70.3096,top_rated,2026-03-15
+Project Hail Mary,8.601,70.3096,popular,2026-03-15
+Project Hail Mary,8.601,70.3096,now_playing,2026-03-15
+12 Angry Men,8.581,26.9975,top_rated,1957-04-10
+The Godfather Part II,8.575,29.7126,top_rated,1974-12-20
+Schindler's List,8.571,27.5033,top_rated,1993-12-15
+Chainsaw Man - The Movie: Reze Arc,8.552,27.6401,top_rated,2025-09-19
+The Dark Knight,8.542,58.8418,top_rated,2008-07-16
+The Dark Knight,8.542,58.8418,popular,2008-07-16
+Young Hearts,8.541,14.8433,top_rated,2024-10-26
+Spirited Away,8.537,46.8144,now_playing,2001-07-20
+Michael,8.532,29.3272,top_rated,2026-04-22
+My Dearest Assassin,8.527,10.513,top_rated,2026-05-06
+The Lord of the Rings: The Return of the King,8.51,41.5793,top_rated,2003-12-17
+The Lord of the Rings: The Return of the King,8.51,41.5793,popular,2003-12-17
+The Green Mile,8.504,29.7976,top_rated,1999-12-10
+Spirited Away,8.5,46.8144,top_rated,2001-07-20
+Interstellar,8.5,72.9677,top_rated,2014-11-04
+The Lord of the Rings: The Fellowship of the Ring,8.5,46.9676,top_rated,2001-12-18
+Interstellar,8.5,72.9677,popular,2014-11-04
+Spirited Away,8.5,46.8144,popular,2001-07-20
+The Lord of the Rings: The Fellowship of the Ring,8.5,46.9676,popular,2001-12-18
+Ray Gunn,8.5,21.3512,now_playing,2026-12-02
+the eternal sunshine tour,8.5,17.597,now_playing,2026-12-12
+Spirited Away,8.5,46.8144,upcoming,2001-07-20
+Dilwale Dulhania Le Jayenge,8.498,8.5435,top_rated,1995-10-20
+Your Name.,8.491,33.216,top_rated,2016-07-01
+Your Name.,8.491,33.216,popular,2016-07-01
+Your Name.,8.491,33.216,now_playing,2016-07-01
+Parasite,8.489,44.2731,top_rated,2019-05-30
+Parasite,8.489,44.2731,popular,2019-05-30
+Pulp Fiction,8.48,36.416,top_rated,1994-09-10
+Pulp Fiction,8.48,36.416,popular,1994-09-10
+Harakiri,8.478,10.2092,top_rated,1962-09-16
+"The Good, the Bad and the Ugly",8.469,22.334,top_rated,1966-12-23
+Impossible Things,8.468,4.1829,top_rated,2021-06-17
+Forrest Gump,8.461,34.9673,top_rated,1994-06-23
+Forrest Gump,8.461,34.9673,popular,1994-06-23
