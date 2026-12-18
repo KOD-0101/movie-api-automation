@@ -1,51 +1,51 @@
 title,rating,popularity,category,release_date
-Batman: Knightfall Part 1: Knightfall,9.0,32.0107,popular,2026-06-23
-Batman: Knightfall Part 1: Knightfall,8.972,32.0107,top_rated,2026-06-23
-Avatar Aang: The Last Airbender,8.901,30.4298,top_rated,2026-07-24
-Avatar Aang: The Last Airbender,8.901,30.4298,popular,2026-07-24
-Hershey,8.813,24.8972,upcoming,2026-11-25
-Swapped,8.809,22.1462,top_rated,2026-05-01
-Accidental Partners,8.8,9.5535,top_rated,2026-03-12
-Hershey,8.8,24.8972,now_playing,2026-11-25
-Demon Slayer: Kimetsu no Yaiba Infinity Castle,8.783,27.7129,top_rated,2025-07-18
-The Shawshank Redemption,8.736,58.4772,top_rated,1994-09-23
-The Shawshank Redemption,8.736,58.4772,popular,1994-09-23
-Facing El Chapo,8.724,17.2465,top_rated,2026-08-21
-The Godfather,8.7,56.6842,popular,1972-03-14
-Scorpion,8.692,18.2764,now_playing,2026-11-26
-The Godfather,8.691,56.6842,top_rated,1972-03-14
-Project Hail Mary,8.601,67.4002,top_rated,2026-03-15
-Chainsaw Man - The Movie: Reze Arc,8.6,26.1625,top_rated,2025-09-19
-Project Hail Mary,8.6,67.4002,popular,2026-03-15
-Project Hail Mary,8.6,67.4002,now_playing,2026-03-15
-12 Angry Men,8.581,27.3557,top_rated,1957-04-10
-The Godfather Part II,8.575,28.0016,top_rated,1974-12-20
-Schindler's List,8.57,25.6001,top_rated,1993-12-15
-The Dark Knight,8.542,57.2206,top_rated,2008-07-16
-The Dark Knight,8.542,57.2206,popular,2008-07-16
-Spirited Away,8.537,49.3556,top_rated,2001-07-20
-Spirited Away,8.537,49.3556,popular,2001-07-20
-Spirited Away,8.537,49.3556,now_playing,2001-07-20
-Spirited Away,8.537,49.3556,upcoming,2001-07-20
-Michael,8.529,27.9296,top_rated,2026-04-22
-Young Hearts,8.522,14.0418,top_rated,2024-10-26
-My Dearest Assassin,8.511,10.7798,top_rated,2026-05-06
-The Lord of the Rings: The Return of the King,8.51,40.6433,top_rated,2003-12-17
-The Lord of the Rings: The Return of the King,8.51,40.6433,popular,2003-12-17
-The Green Mile,8.504,29.5012,top_rated,1999-12-10
-Dilwale Dulhania Le Jayenge,8.5,8.7831,top_rated,1995-10-20
-Pulp Fiction,8.5,36.2356,popular,1994-09-10
-Interstellar,8.494,74.152,top_rated,2014-11-04
-Your Name.,8.491,32.7687,top_rated,2016-07-01
-Parasite,8.489,46.3718,top_rated,2019-05-30
-Parasite,8.489,46.3718,popular,2019-05-30
-Pulp Fiction,8.48,36.2356,top_rated,1994-09-10
-Harakiri,8.478,9.0375,top_rated,1962-09-16
-"The Good, the Bad and the Ugly",8.469,21.1327,top_rated,1966-12-23
-Impossible Things,8.468,3.7848,top_rated,2021-06-17
-Forrest Gump,8.461,35.1459,top_rated,1994-06-23
-Forrest Gump,8.461,35.1459,popular,1994-06-23
-The Lord of the Rings: The Fellowship of the Ring,8.453,48.3765,top_rated,2001-12-18
-The Lord of the Rings: The Fellowship of the Ring,8.453,48.3765,popular,2001-12-18
-Seven Samurai,8.452,19.0798,top_rated,1954-04-26
-GoodFellas,8.451,26.1357,top_rated,1990-09-12
+Batman: Knightfall Part 1: Knightfall,8.972,32.1646,top_rated,2026-06-23
+Batman: Knightfall Part 1: Knightfall,8.972,32.1646,popular,2026-06-23
+Avatar Aang: The Last Airbender,8.901,30.4458,top_rated,2026-07-24
+Hershey,8.85,22.7164,now_playing,2026-11-25
+Hershey,8.85,22.7164,upcoming,2026-11-25
+Swapped,8.809,21.4741,top_rated,2026-05-01
+Accidental Partners,8.8,9.4282,top_rated,2026-03-12
+Demon Slayer: Kimetsu no Yaiba Infinity Castle,8.783,27.2533,top_rated,2025-07-18
+The Shawshank Redemption,8.736,58.874,top_rated,1994-09-23
+The Shawshank Redemption,8.736,58.874,popular,1994-09-23
+Facing El Chapo,8.7,18.1686,top_rated,2026-08-21
+The Godfather,8.691,53.3377,top_rated,1972-03-14
+The Godfather,8.691,53.3377,popular,1972-03-14
+Project Hail Mary,8.6,65.2547,top_rated,2026-03-15
+Project Hail Mary,8.6,65.2547,popular,2026-03-15
+Project Hail Mary,8.6,65.2547,now_playing,2026-03-15
+12 Angry Men,8.582,27.974,top_rated,1957-04-10
+The Godfather Part II,8.575,26.7523,top_rated,1974-12-20
+Schindler's List,8.57,25.7469,top_rated,1993-12-15
+Chainsaw Man - The Movie: Reze Arc,8.553,25.2162,top_rated,2025-09-19
+The Dark Knight,8.542,57.6899,top_rated,2008-07-16
+The Dark Knight,8.542,57.6899,popular,2008-07-16
+Spirited Away,8.537,52.5033,top_rated,2001-07-20
+Spirited Away,8.537,52.5033,popular,2001-07-20
+Spirited Away,8.537,52.5033,now_playing,2001-07-20
+Spirited Away,8.537,52.5033,upcoming,2001-07-20
+Michael,8.527,28.7999,top_rated,2026-04-22
+The Lord of the Rings: The Return of the King,8.51,40.5125,top_rated,2003-12-17
+The Lord of the Rings: The Return of the King,8.51,40.5125,popular,2003-12-17
+My Dearest Assassin,8.509,10.8259,top_rated,2026-05-06
+The Green Mile,8.504,29.2024,top_rated,1999-12-10
+Young Hearts,8.5,14.0927,top_rated,2024-10-26
+Dilwale Dulhania Le Jayenge,8.5,8.8234,top_rated,1995-10-20
+Your Name.,8.5,34.5045,top_rated,2016-07-01
+Pulp Fiction,8.5,36.5055,top_rated,1994-09-10
+Interstellar,8.495,72.3873,top_rated,2014-11-04
+Interstellar,8.495,72.3873,popular,2014-11-04
+Your Name.,8.491,34.5045,now_playing,2016-07-01
+Parasite,8.49,46.4165,top_rated,2019-05-30
+Parasite,8.49,46.4165,popular,2019-05-30
+Pulp Fiction,8.48,36.5055,popular,1994-09-10
+Harakiri,8.479,10.1546,top_rated,1962-09-16
+"The Good, the Bad and the Ugly",8.469,21.0328,top_rated,1966-12-23
+Impossible Things,8.468,3.8504,top_rated,2021-06-17
+Forrest Gump,8.461,34.0155,top_rated,1994-06-23
+Forrest Gump,8.461,34.0155,popular,1994-06-23
+The Lord of the Rings: The Fellowship of the Ring,8.454,47.3315,top_rated,2001-12-18
+The Lord of the Rings: The Fellowship of the Ring,8.453,47.3315,popular,2001-12-18
+Seven Samurai,8.452,19.8227,top_rated,1954-04-26
+GoodFellas,8.451,26.3815,top_rated,1990-09-12
